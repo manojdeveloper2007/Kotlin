@@ -17,7 +17,7 @@ fun main() {
 
 
     var greet ={
-        name : String -> String
+        name : String ->
             print("Hello $name")
     }
 
